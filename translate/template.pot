@@ -1,0 +1,384 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Tasks package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Tasks\n"
+"Report-Msgid-Bugs-To: https://github.com/Intaria/desktop-tasks-widget/issues\n"
+"POT-Creation-Date: 2026-12-26 15:17+0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: package/contents/ui/main.qml:502
+msgid "%1 window"
+msgid_plural "%1 windows"
+msgstr[0] ""
+msgstr[1] ""
+
+#: package/contents/ui/ContextMenu.qml:150
+msgctxt "action:inmenu"
+msgid "&All Desktops"
+msgstr ""
+
+#: package/contents/ui/ContextMenu.qml:499
+msgctxt "@action:inmenu"
+msgid "&Close"
+msgstr ""
+
+#: package/contents/ui/ContextMenu.qml:499
+msgctxt "@action:inmenu"
+msgid "&Close All"
+msgstr ""
+
+#: package/contents/ui/ContextMenu.qml:436
+msgctxt "action:inmenu"
+msgid "&Fullscreen"
+msgstr ""
+
+#: package/contents/ui/ContextMenu.qml:453
+msgctxt "@action:inmenu"
+msgid "&Hide from Screencast"
+msgstr ""
+
+#: package/contents/ui/ContextMenu.qml:392
+msgctxt "action:inmenu"
+msgid "&Move"
+msgstr ""
+
+#: package/contents/ui/ContextMenu.qml:177
+msgctxt "action:inmenu"
+msgid "&New Desktop"
+msgstr ""
+
+#: package/contents/ui/ContextMenu.qml:444
+msgctxt "@action:inmenu"
+msgid "&No Titlebar and Frame"
+msgstr ""
+
+#: package/contents/ui/ContextMenu.qml:300
+#: package/contents/ui/ContextMenu.qml:315
+msgctxt "action:inmenu"
+msgid "&Pin to Task Manager"
+msgstr ""
+
+#: package/contents/ui/ContextMenu.qml:214
+msgctxt "action:inmenu"
+msgid "Add To Current Activity"
+msgstr ""
+
+#: package/contents/ui/ContextMenu.qml:225
+msgctxt "action:inmenu"
+msgid "All Activities"
+msgstr ""
+
+#: package/contents/ui/ContextMenu.qml:464
+msgctxt "@option:check inmenu"
+msgid "Allow this program to be grouped"
+msgstr ""
+
+#: package/contents/ui/ConfigBehavior.qml:39
+msgid "Alphabetically"
+msgstr ""
+
+#: package/contents/config/config.qml:6
+msgid "Appearance"
+msgstr ""
+
+#: package/contents/config/config.qml:11
+msgid "Behavior"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:58
+msgid "Bottom (right on vertical panels)"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:111
+msgid "Bounce icon while an app is starting"
+msgstr ""
+
+#: package/contents/ui/ConfigBehavior.qml:39
+msgid "By activity"
+msgstr ""
+
+#: package/contents/ui/ConfigBehavior.qml:39
+msgid "By desktop"
+msgstr ""
+
+#: package/contents/ui/ConfigBehavior.qml:25
+msgid "By program name"
+msgstr ""
+
+#: package/contents/ui/ConfigBehavior.qml:50
+msgid "Clicking active task:"
+msgstr ""
+
+#: package/contents/ui/ConfigBehavior.qml:29
+msgid "Clicking grouped task:"
+msgstr ""
+
+#: package/contents/ui/ConfigBehavior.qml:56
+msgid "Closes window or group"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:102
+msgid "Corner radius:"
+msgstr ""
+
+#: package/contents/ui/ConfigBehavior.qml:31
+msgid "Cycles through its windows"
+msgstr ""
+
+#: package/contents/ui/ConfigBehavior.qml:25
+msgid "Do not group"
+msgstr ""
+
+#: package/contents/ui/ConfigBehavior.qml:56
+msgid "Does nothing"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:52
+msgid "Dot"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:109
+msgid "Extras:"
+msgstr ""
+
+#: package/contents/ui/ConfigBehavior.qml:68
+msgid "From current activity"
+msgstr ""
+
+#: package/contents/ui/ConfigBehavior.qml:67
+msgid "From current desktop"
+msgstr ""
+
+#: package/contents/ui/ConfigBehavior.qml:66
+msgid "From current screen"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:52
+msgid "Full-width line"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:93
+msgid "Give open apps the same tint"
+msgstr ""
+
+#: package/contents/ui/ConfigBehavior.qml:24
+msgid "Group:"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:85
+msgid "Highlight on hover"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:87
+msgid "Hover strength:"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:31
+msgid "Icon size:"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:67
+msgid "Indicator colour:"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:56
+msgid "Indicator position:"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:51
+msgid "Indicator:"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:36
+msgid "Item width:"
+msgstr ""
+
+#: package/contents/ui/ContextMenu.qml:421
+msgctxt "action:inmenu"
+msgid "Keep &Above Others"
+msgstr ""
+
+#: package/contents/ui/ContextMenu.qml:428
+msgctxt "action:inmenu"
+msgid "Keep &Below Others"
+msgstr ""
+
+#: package/contents/ui/ConfigBehavior.qml:43
+msgid "Keep pinned apps separate from open windows"
+msgstr ""
+
+#: package/contents/ui/ContextMenu.qml:406
+msgctxt "action:inmenu"
+msgid "Ma&ximize"
+msgstr ""
+
+#: package/contents/ui/ConfigBehavior.qml:39
+msgid "Manually (drag to reorder)"
+msgstr ""
+
+#: package/contents/ui/ContextMenu.qml:414
+msgctxt "action:inmenu"
+msgid "Mi&nimize"
+msgstr ""
+
+#: package/contents/ui/ConfigBehavior.qml:55
+msgid "Middle-click:"
+msgstr ""
+
+#: package/contents/ui/ConfigBehavior.qml:56
+msgid "Minimizes / restores"
+msgstr ""
+
+#: package/contents/ui/ConfigBehavior.qml:51
+msgid "Minimizes it"
+msgstr ""
+
+#: package/contents/ui/ContextMenu.qml:384
+msgctxt "item:inmenu opens submenu"
+msgid "More"
+msgstr ""
+
+#: package/contents/ui/ConfigBehavior.qml:60
+msgid "Mouse wheel:"
+msgstr ""
+
+#: package/contents/ui/ContextMenu.qml:128
+msgctxt "action:inmenu"
+msgid "Move &To Current Desktop"
+msgstr ""
+
+#: package/contents/ui/ContextMenu.qml:277
+msgctxt "action:inmenu"
+msgid "Move to %1"
+msgstr ""
+
+#: package/contents/ui/ContextMenu.qml:102
+msgctxt "action:inmenu"
+msgid "Move to &Desktop"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:52
+msgid "None"
+msgstr ""
+
+#: package/contents/ui/ContextMenu.qml:347
+msgctxt "action:inmenu"
+msgid "On All Activities"
+msgstr ""
+
+#: package/contents/ui/ContextMenu.qml:351
+msgctxt "action:inmenu"
+msgid "On The Current Activity"
+msgstr ""
+
+#: package/contents/ui/ContextMenu.qml:90
+msgctxt "action:inmenu"
+msgid "Open New Window"
+msgstr ""
+
+#: package/contents/ui/ConfigBehavior.qml:56
+msgid "Opens a new window"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:52
+msgid "Pill (grows when active)"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:110
+msgid "Pulse orange when an app needs attention"
+msgstr ""
+
+#: package/contents/ui/ContextMenu.qml:398
+msgctxt "action:inmenu"
+msgid "Re&size"
+msgstr ""
+
+#: package/contents/ui/ConfigBehavior.qml:61
+msgid "Scrolls through open windows"
+msgstr ""
+
+#: package/contents/ui/ContextMenu.qml:194
+msgctxt "action:inmenu"
+msgid "Show in &Activities"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:62
+msgid "Show indicator for open apps that aren't active"
+msgstr ""
+
+#: package/contents/ui/ConfigBehavior.qml:66
+msgid "Show only tasks:"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:109
+msgid "Show tooltips"
+msgstr ""
+
+#: package/contents/ui/ConfigBehavior.qml:31
+msgid "Shows a list of its windows"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:112
+msgid "Shrink icon slightly when clicked"
+msgstr ""
+
+#: package/contents/ui/ConfigBehavior.qml:38
+msgid "Sort:"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:42
+msgid "Spacing between items:"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:81
+msgid "Task background:"
+msgstr ""
+
+#: package/contents/ui/ConfigBehavior.qml:69
+msgid "That are minimized"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:95
+msgid "Tint strength:"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:92
+msgid "Tint the active app's background"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:58
+msgid "Top (left on vertical panels)"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:82
+msgid "Transparent"
+msgstr ""
+
+#: package/contents/ui/ConfigBehavior.qml:76
+msgid "Unhide when a window wants attention"
+msgstr ""
+
+#: package/contents/ui/ContextMenu.qml:373
+msgctxt "action:inmenu"
+msgid "Unpin from Task Manager"
+msgstr ""
+
+#: package/contents/ui/ConfigAppearance.qml:68
+msgid "Use accent colour"
+msgstr ""
+
+#: package/contents/ui/ConfigBehavior.qml:75
+msgid "When panel is hidden:"
+msgstr ""

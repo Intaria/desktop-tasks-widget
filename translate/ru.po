@@ -1,0 +1,385 @@
+# Russian translation for Tasks
+# Copyright (C) 2026
+# This file is distributed under the same license as the Tasks package.
+# Maxim Kuznetsov, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Tasks\n"
+"Report-Msgid-Bugs-To: https://github.com/Intaria/desktop-tasks-widget/issues\n"
+"POT-Creation-Date: 2026-12-26 15:17+0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: package/contents/ui/main.qml:502
+msgid "%1 window"
+msgid_plural "%1 windows"
+msgstr[0] ""
+msgstr[1] ""
+
+#: package/contents/ui/ContextMenu.qml:150
+msgctxt "action:inmenu"
+msgid "&All Desktops"
+msgstr "&Все рабочие столы"
+
+#: package/contents/ui/ContextMenu.qml:499
+msgctxt "@action:inmenu"
+msgid "&Close"
+msgstr "&Закрыть"
+
+#: package/contents/ui/ContextMenu.qml:499
+msgctxt "@action:inmenu"
+msgid "&Close All"
+msgstr "&Закрыть все"
+
+#: package/contents/ui/ContextMenu.qml:436
+msgctxt "action:inmenu"
+msgid "&Fullscreen"
+msgstr "Во &весь экран"
+
+#: package/contents/ui/ContextMenu.qml:453
+msgctxt "@action:inmenu"
+msgid "&Hide from Screencast"
+msgstr "&Скрыть с записи экрана"
+
+#: package/contents/ui/ContextMenu.qml:392
+msgctxt "action:inmenu"
+msgid "&Move"
+msgstr "&Переместить"
+
+#: package/contents/ui/ContextMenu.qml:177
+msgctxt "action:inmenu"
+msgid "&New Desktop"
+msgstr "&Новый рабочий стол"
+
+#: package/contents/ui/ContextMenu.qml:444
+msgctxt "@action:inmenu"
+msgid "&No Titlebar and Frame"
+msgstr "&Без заголовка и рамки"
+
+#: package/contents/ui/ContextMenu.qml:300
+#: package/contents/ui/ContextMenu.qml:315
+msgctxt "action:inmenu"
+msgid "&Pin to Task Manager"
+msgstr "&Закрепить на панели задач"
+
+#: package/contents/ui/ContextMenu.qml:214
+msgctxt "action:inmenu"
+msgid "Add To Current Activity"
+msgstr "Добавить в текущую комнату"
+
+#: package/contents/ui/ContextMenu.qml:225
+msgctxt "action:inmenu"
+msgid "All Activities"
+msgstr "Все комнаты"
+
+#: package/contents/ui/ContextMenu.qml:464
+msgctxt "@option:check inmenu"
+msgid "Allow this program to be grouped"
+msgstr "Разрешить группировку этой программы"
+
+#: package/contents/ui/ConfigBehavior.qml:39
+msgid "Alphabetically"
+msgstr "По алфавиту"
+
+#: package/contents/config/config.qml:6
+msgid "Appearance"
+msgstr "Внешний вид"
+
+#: package/contents/config/config.qml:11
+msgid "Behavior"
+msgstr "Поведение"
+
+#: package/contents/ui/ConfigAppearance.qml:58
+msgid "Bottom (right on vertical panels)"
+msgstr "Снизу (справа на вертикальных панелях)"
+
+#: package/contents/ui/ConfigAppearance.qml:111
+msgid "Bounce icon while an app is starting"
+msgstr "Покачивать значок при запуске приложения"
+
+#: package/contents/ui/ConfigBehavior.qml:39
+msgid "By activity"
+msgstr "По комнате"
+
+#: package/contents/ui/ConfigBehavior.qml:39
+msgid "By desktop"
+msgstr "По рабочему столу"
+
+#: package/contents/ui/ConfigBehavior.qml:25
+msgid "By program name"
+msgstr "По имени программы"
+
+#: package/contents/ui/ConfigBehavior.qml:50
+msgid "Clicking active task:"
+msgstr "Клик по активной задаче:"
+
+#: package/contents/ui/ConfigBehavior.qml:29
+msgid "Clicking grouped task:"
+msgstr "Клик по сгруппированной задаче:"
+
+#: package/contents/ui/ConfigBehavior.qml:56
+msgid "Closes window or group"
+msgstr "Закрывает окно или группу"
+
+#: package/contents/ui/ConfigAppearance.qml:102
+msgid "Corner radius:"
+msgstr "Радиус скругления:"
+
+#: package/contents/ui/ConfigBehavior.qml:31
+msgid "Cycles through its windows"
+msgstr "Переключает её окна"
+
+#: package/contents/ui/ConfigBehavior.qml:25
+msgid "Do not group"
+msgstr "Не группировать"
+
+#: package/contents/ui/ConfigBehavior.qml:56
+msgid "Does nothing"
+msgstr "Ничего не делает"
+
+#: package/contents/ui/ConfigAppearance.qml:52
+msgid "Dot"
+msgstr "Точка"
+
+#: package/contents/ui/ConfigAppearance.qml:109
+msgid "Extras:"
+msgstr "Дополнительно:"
+
+#: package/contents/ui/ConfigBehavior.qml:68
+msgid "From current activity"
+msgstr "Из текущей комнаты"
+
+#: package/contents/ui/ConfigBehavior.qml:67
+msgid "From current desktop"
+msgstr "С текущего рабочего стола"
+
+#: package/contents/ui/ConfigBehavior.qml:66
+msgid "From current screen"
+msgstr "С текущего экрана"
+
+#: package/contents/ui/ConfigAppearance.qml:52
+msgid "Full-width line"
+msgstr "Линия во всю ширину"
+
+#: package/contents/ui/ConfigAppearance.qml:93
+msgid "Give open apps the same tint"
+msgstr "Тот же тон для открытых приложений"
+
+#: package/contents/ui/ConfigBehavior.qml:24
+msgid "Group:"
+msgstr "Группировка:"
+
+#: package/contents/ui/ConfigAppearance.qml:85
+msgid "Highlight on hover"
+msgstr "Подсветка при наведении"
+
+#: package/contents/ui/ConfigAppearance.qml:87
+msgid "Hover strength:"
+msgstr "Сила подсветки:"
+
+#: package/contents/ui/ConfigAppearance.qml:31
+msgid "Icon size:"
+msgstr "Размер значков:"
+
+#: package/contents/ui/ConfigAppearance.qml:67
+msgid "Indicator colour:"
+msgstr "Цвет индикатора:"
+
+#: package/contents/ui/ConfigAppearance.qml:56
+msgid "Indicator position:"
+msgstr "Положение индикатора:"
+
+#: package/contents/ui/ConfigAppearance.qml:51
+msgid "Indicator:"
+msgstr "Индикатор:"
+
+#: package/contents/ui/ConfigAppearance.qml:36
+msgid "Item width:"
+msgstr "Ширина элемента:"
+
+#: package/contents/ui/ContextMenu.qml:421
+msgctxt "action:inmenu"
+msgid "Keep &Above Others"
+msgstr "Держать &поверх остальных"
+
+#: package/contents/ui/ContextMenu.qml:428
+msgctxt "action:inmenu"
+msgid "Keep &Below Others"
+msgstr "Держать &под остальными"
+
+#: package/contents/ui/ConfigBehavior.qml:43
+msgid "Keep pinned apps separate from open windows"
+msgstr "Закреплённые приложения отдельно от открытых окон"
+
+#: package/contents/ui/ContextMenu.qml:406
+msgctxt "action:inmenu"
+msgid "Ma&ximize"
+msgstr "Ра&звернуть"
+
+#: package/contents/ui/ConfigBehavior.qml:39
+msgid "Manually (drag to reorder)"
+msgstr "Вручную (перетаскиванием)"
+
+#: package/contents/ui/ContextMenu.qml:414
+msgctxt "action:inmenu"
+msgid "Mi&nimize"
+msgstr "&Свернуть"
+
+#: package/contents/ui/ConfigBehavior.qml:55
+msgid "Middle-click:"
+msgstr "Средняя кнопка:"
+
+#: package/contents/ui/ConfigBehavior.qml:56
+msgid "Minimizes / restores"
+msgstr "Сворачивает / восстанавливает"
+
+#: package/contents/ui/ConfigBehavior.qml:51
+msgid "Minimizes it"
+msgstr "Сворачивает"
+
+#: package/contents/ui/ContextMenu.qml:384
+msgctxt "item:inmenu opens submenu"
+msgid "More"
+msgstr "Ещё"
+
+#: package/contents/ui/ConfigBehavior.qml:60
+msgid "Mouse wheel:"
+msgstr "Колесо мыши:"
+
+#: package/contents/ui/ContextMenu.qml:128
+msgctxt "action:inmenu"
+msgid "Move &To Current Desktop"
+msgstr "Переместить на &текущий рабочий стол"
+
+#: package/contents/ui/ContextMenu.qml:277
+msgctxt "action:inmenu"
+msgid "Move to %1"
+msgstr "Переместить в %1"
+
+#: package/contents/ui/ContextMenu.qml:102
+msgctxt "action:inmenu"
+msgid "Move to &Desktop"
+msgstr "Переместить на &рабочий стол"
+
+#: package/contents/ui/ConfigAppearance.qml:52
+msgid "None"
+msgstr "Нет"
+
+#: package/contents/ui/ContextMenu.qml:347
+msgctxt "action:inmenu"
+msgid "On All Activities"
+msgstr "Во всех комнатах"
+
+#: package/contents/ui/ContextMenu.qml:351
+msgctxt "action:inmenu"
+msgid "On The Current Activity"
+msgstr "В текущей комнате"
+
+#: package/contents/ui/ContextMenu.qml:90
+msgctxt "action:inmenu"
+msgid "Open New Window"
+msgstr "Открыть новое окно"
+
+#: package/contents/ui/ConfigBehavior.qml:56
+msgid "Opens a new window"
+msgstr "Открывает новое окно"
+
+#: package/contents/ui/ConfigAppearance.qml:52
+msgid "Pill (grows when active)"
+msgstr "Планка (растёт у активного)"
+
+#: package/contents/ui/ConfigAppearance.qml:110
+msgid "Pulse orange when an app needs attention"
+msgstr "Оранжевая пульсация, когда приложение требует внимания"
+
+#: package/contents/ui/ContextMenu.qml:398
+msgctxt "action:inmenu"
+msgid "Re&size"
+msgstr "Изменить &размер"
+
+#: package/contents/ui/ConfigBehavior.qml:61
+msgid "Scrolls through open windows"
+msgstr "Прокручивает открытые окна"
+
+#: package/contents/ui/ContextMenu.qml:194
+msgctxt "action:inmenu"
+msgid "Show in &Activities"
+msgstr "Показать в &комнатах"
+
+#: package/contents/ui/ConfigAppearance.qml:62
+msgid "Show indicator for open apps that aren't active"
+msgstr "Показывать индикатор для открытых, но неактивных приложений"
+
+#: package/contents/ui/ConfigBehavior.qml:66
+msgid "Show only tasks:"
+msgstr "Показывать только задачи:"
+
+#: package/contents/ui/ConfigAppearance.qml:109
+msgid "Show tooltips"
+msgstr "Показывать всплывающие подсказки"
+
+#: package/contents/ui/ConfigBehavior.qml:31
+msgid "Shows a list of its windows"
+msgstr "Показывает список её окон"
+
+#: package/contents/ui/ConfigAppearance.qml:112
+msgid "Shrink icon slightly when clicked"
+msgstr "Слегка уменьшать значок при нажатии"
+
+#: package/contents/ui/ConfigBehavior.qml:38
+msgid "Sort:"
+msgstr "Сортировка:"
+
+#: package/contents/ui/ConfigAppearance.qml:42
+msgid "Spacing between items:"
+msgstr "Интервал между элементами:"
+
+#: package/contents/ui/ConfigAppearance.qml:81
+msgid "Task background:"
+msgstr "Фон задач:"
+
+#: package/contents/ui/ConfigBehavior.qml:69
+msgid "That are minimized"
+msgstr "Свернутые"
+
+#: package/contents/ui/ConfigAppearance.qml:95
+msgid "Tint strength:"
+msgstr "Сила тона:"
+
+#: package/contents/ui/ConfigAppearance.qml:92
+msgid "Tint the active app's background"
+msgstr "Тонировать фон активного приложения"
+
+#: package/contents/ui/ConfigAppearance.qml:58
+msgid "Top (left on vertical panels)"
+msgstr "Сверху (слева на вертикальных панелях)"
+
+#: package/contents/ui/ConfigAppearance.qml:82
+msgid "Transparent"
+msgstr "Прозрачный"
+
+#: package/contents/ui/ConfigBehavior.qml:76
+msgid "Unhide when a window wants attention"
+msgstr "Показывать, когда окно требует внимания"
+
+#: package/contents/ui/ContextMenu.qml:373
+msgctxt "action:inmenu"
+msgid "Unpin from Task Manager"
+msgstr "Открепить от панели задач"
+
+#: package/contents/ui/ConfigAppearance.qml:68
+msgid "Use accent colour"
+msgstr "Использовать акцентный цвет"
+
+#: package/contents/ui/ConfigBehavior.qml:75
+msgid "When panel is hidden:"
+msgstr "Когда панель скрыта:"
+
