@@ -10,6 +10,7 @@ import QtQml.Models
 import org.kde.plasma.plasmoid
 import org.kde.plasma.core as PlasmaCore
 import org.kde.ksvg as KSvg
+import Intaria.Design
 import org.kde.plasma.components as PlasmaComponents
 import org.kde.plasma.extras as PlasmaExtras
 import org.kde.kirigami as Kirigami
@@ -20,9 +21,6 @@ PlasmoidItem {
 
     readonly property var cfg: Plasmoid.configuration
     readonly property bool vertical: Plasmoid.formFactor === PlasmaCore.Types.Vertical
-    readonly property bool atTop: Plasmoid.location === PlasmaCore.Types.TopEdge
-    readonly property bool atBottom: Plasmoid.location === PlasmaCore.Types.BottomEdge
-    readonly property bool atLeft: Plasmoid.location === PlasmaCore.Types.LeftEdge
 
     // Panel thickness and size of one task cell along the panel.
     readonly property real thickness: vertical ? width : height
@@ -445,23 +443,18 @@ PlasmoidItem {
                     }
                 }
 
-                // ---- экспандер группы — как штатный GroupExpanderOverlay: элемент
-                // спрайта group-expander-<кромка> у края панели, по центру иконки
-                KSvg.SvgItem {
+                // ---- индикатор группы: бейдж с числом окон сверху по центру
+                Badge {
+                    count: task.model.ChildCount || 0
                     visible: task.isGroup
                     anchors {
-                        top: root.atTop ? parent.top : undefined
-                        bottom: root.atBottom ? parent.bottom : undefined
-                        left: root.atLeft ? parent.left : undefined
-                        right: (!root.atTop && !root.atBottom && !root.atLeft) ? parent.right : undefined
+                        top: parent.top
+                        topMargin: 1
                         horizontalCenter: root.vertical ? undefined : icon.horizontalCenter
+                        left: root.vertical ? parent.left : undefined
+                        leftMargin: 1
                         verticalCenter: root.vertical ? icon.verticalCenter : undefined
                     }
-                    implicitWidth: Math.min(naturalSize.width, icon.width)
-                    implicitHeight: Math.min(naturalSize.height, icon.width)
-                    imagePath: "widgets/tasks"
-                    elementId: root.atTop ? "group-expander-top" : root.atLeft ? "group-expander-left"
-                            : root.atBottom ? "group-expander-bottom" : "group-expander-right"
                 }
 
                 // ---- indicator
