@@ -15,7 +15,7 @@
         "License": "GPL-2.0-or-later",
         "Name": "Tasks",
         "Name[ru]": "Панель задач",
-        "Version": "1.0.0",
+        "Version": "1.2.2",
         "Website": "https://github.com/Intaria/desktop-tasks-widget"
     },
     "X-Plasma-API-Minimum-Version": "6.0",

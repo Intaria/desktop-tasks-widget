@@ -115,7 +115,8 @@ PlasmoidItem {
             if (!dataAt(i, -1, TaskManager.AbstractTasksModel.IsLauncher)
                 && !dataAt(i, -1, TaskManager.AbstractTasksModel.IsStartup)) {
                 if (dataAt(i, -1, TaskManager.AbstractTasksModel.IsGroupParent)) {
-                    tasksModel.requestActivate(tasksModel.makeModelIndex(i, 0));
+                    tasksModel.requestActivate(tasksModel.makeModelIndex(
+                        i, lastActiveChild(i, dataAt(i, -1, TaskManager.AbstractTasksModel.ChildCount) || 0)));
                 } else {
                     tasksModel.requestActivate(tasksModel.makeModelIndex(i));
                 }
@@ -124,7 +125,19 @@ PlasmoidItem {
         }
     }
 
-    // Activate the next window inside a group.
+    // The group's most recently used window: highest in the stacking order.
+    function lastActiveChild(row, count) {
+        let best = 0;
+        let bestOrder = -1;
+        for (let c = 0; c < count; ++c) {
+            const order = dataAt(row, c, TaskManager.AbstractTasksModel.StackingOrder);
+            if (order > bestOrder) { best = c; bestOrder = order; }
+        }
+        return best;
+    }
+
+    // Activate the next window inside a group; with none of them active, the
+    // last used one instead of the first in model order.
     function cycleGroup(row) {
         const count = dataAt(row, -1, TaskManager.AbstractTasksModel.ChildCount) || 0;
         if (count === 0) return;
@@ -132,7 +145,8 @@ PlasmoidItem {
         for (let c = 0; c < count; ++c) {
             if (dataAt(row, c, TaskManager.AbstractTasksModel.IsActive)) { current = c; break; }
         }
-        tasksModel.requestActivate(tasksModel.makeModelIndex(row, (current + 1) % count));
+        const next = current < 0 ? lastActiveChild(row, count) : (current + 1) % count;
+        tasksModel.requestActivate(tasksModel.makeModelIndex(row, next));
     }
 
     function publishGeometry(item, row) {
@@ -390,10 +404,14 @@ PlasmoidItem {
                     prefix: isHovered ? root.taskPrefixHovered(basePrefix) : root.taskPrefix(basePrefix)
                 }
 
-                // ---- attention: пульс поверх рамки
+                // ---- attention: пульс поверх рамки — в пределах заливки спрайта
                 Rectangle {
                     id: bg
                     anchors.fill: parent
+                    anchors.leftMargin: frame.margins.left
+                    anchors.rightMargin: frame.margins.right
+                    anchors.topMargin: frame.margins.top
+                    anchors.bottomMargin: frame.margins.bottom
                     radius: root.cfg.highlightRadius
                     visible: task.attention
                     color: root.attentionColor
